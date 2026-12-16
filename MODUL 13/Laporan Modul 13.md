@@ -1,4 +1,4 @@
-# <h1 align="center">Laporan Praktikum Modul 13 - Codeblocks IDE & Pengenalan Bahas C++ (Bagian Pertama)</h1>
+# <h1 align="center">Laporan Praktikum Modul 13 - MULTI LINKED LIST</h1>
 <p align="center">Bayusatrio Suryanovic Ibrahim - 109082500047</p>
 
 ## Guided 
