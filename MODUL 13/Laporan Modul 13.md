@@ -1373,7 +1373,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](https://github.com/(username github kalian)/(nama repository github kalian)/blob/main/(path folder menyimpan screenshot output)/(nama file screenshot output).png)
+![Screenshot Output Unguided 1](<https://github.com/BayusatrioSuryanovicIbrahim/PRAKTIKUM-STRUKTUR-DATA/blob/main/MODUL%2013/UNGUIDED/UNGUIDED%201/Tangkapan%20Layar%202026-12-16%20pukul%2022.03.25.png>)
 
 ### penjelasan unguided 1 
 Mengimplementasikan multilevel doubly linked list, di mana setiap node induk dapat memiliki sebuah doubly linked list anak. Program membuat tiga node induk bernilai 1, 2, dan 3, kemudian menambahkan child 10, 5, dan 20 pada induk 1 serta child 30 dan 40 pada induk 3. Node induk dan anak dapat ditelusuri dengan operasi pencarian, dihitung jumlahnya, ditampilkan, serta dihapus secara terarah. Program juga menunjukkan penghapusan child bernilai 20, penghapusan induk beserta seluruh child-nya, dan pengosongan seluruh list melalui fungsi delAll.
@@ -1618,7 +1618,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 2_1](https://github.com/(username github kalian)/(nama repository github kalian)/blob/main/(path folder menyimpan screenshot output)/(nama file screenshot output).png)
+![Screenshot Output Unguided 2](<https://github.com/BayusatrioSuryanovicIbrahim/PRAKTIKUM-STRUKTUR-DATA/blob/main/MODUL%2013/UNGUIDED/UNGUIDED%202/Tangkapan%20Layar%202026-12-16%20pukul%2022.08.17.png>)
 
 ### penjelasan unguided 2
 Mengimplementasikan single linked list melingkar untuk menyimpan data mahasiswa yang terdiri atas nama, NIM, jenis kelamin, dan IPK. Program mendemonstrasikan pembuatan list, alokasi node, penambahan data di awal, tengah, dan akhir list, pencarian node berdasarkan NIM, serta penampilan seluruh data. Pointer next pada node terakhir diarahkan kembali ke node pertama sehingga penelusuran list berakhir ketika kembali ke node awal.
